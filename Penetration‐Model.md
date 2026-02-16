@@ -49,4 +49,4 @@ Several elements are factored into the evaluation to capture real-world variabil
 
 This model demonstrates a balanced approach to computational efficiency and physical accuracy, prioritizing material science fundamentals in real-time contexts.
 
-> Related concepts → [[Materials-Reference]] (property sets), [[Underlying-Math]]
+> Related concepts → [[Materials-Reference]] (property sets), [[Underlying-Maths]]
