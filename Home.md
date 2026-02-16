@@ -83,7 +83,7 @@ A singleton-style registry handles runtime resolution, caching, dynamic modifica
 - **Spalling**  
   Material-specific back-face and internal spall generation on high-velocity impact, driven by shock wave propagation and tensile failure behind the impact face
 
-> Governing equations, integration comparison, and derived distributions → [[Underlying-Math]]
+> Governing equations, integration comparison, and derived distributions → [[Underlying-Maths]]
 
 ## Global Controls & Engineering Parameters
 
