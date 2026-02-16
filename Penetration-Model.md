@@ -45,7 +45,7 @@ Several elements are factored into the evaluation to capture real-world variabil
   This is the primary mode, though it may yield unexpected behavior for extreme cases (e.g., targets thicker than ~20 cm or with unusually low stiffness).
 
 > [!WARNING]  
-> Limitations stem from assumptions in fracture propagation and yield modeling; results are tuned for typical small-arms scenarios and may require calibration for outliers.
+> Results are tuned for typical small-arms and common armament scenarios and may require calibration for outliers.
 
 This model demonstrates a balanced approach to computational efficiency and physical accuracy, prioritizing material science fundamentals in real-time contexts.
 
