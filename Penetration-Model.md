@@ -42,7 +42,7 @@ Several elements are factored into the evaluation to capture real-world variabil
 
 - **Detailed Mode**  
   Engages full bidirectional analysis, incorporating all material traits for more nuanced results.  
-  This is the primary mode, though it may yield unexpected behavior for extreme cases (e.g., targets thicker than ~20 cm with unusually low stiffness. Fluid if the issue I am reffering to).
+  This is the primary mode, though it may yield unexpected behavior for extreme cases (e.g., targets with unusually low stiffness and of a certain thickness. Fluid is the issue I am reffering to).
 
 > [!WARNING]  
 > Results are tuned for typical small-arms and common armament scenarios and may require calibration for outliers.
