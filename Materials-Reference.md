@@ -2,7 +2,7 @@
 
 In the redesigned RiftStrike Ballistic System, realistic terminal effects depend on a detailed material property set that captures not only static behavior but also dynamic response under ballistic strain rates.
 
-While conventional physics materials handle basic collision responses, accurate prediction of penetration, failure mode, residual velocity after ricochet, and spall generation requires significantly more information. The system therefore uses a dedicated structure — PhysMatProperties (commonly referred to as PhysMat) — to encapsulate these parameters.
+While conventional physics materials handle basic collision responses, accurate prediction of penetration, failure mode, residual velocity after ricochet, and spall generation requires significantly more information. The system therefore uses a dedicated structure: PhysMatProperties (commonly referred to as PhysMat) to encapsulate these parameters.
 
 > [!NOTE]  
 > Every field, unit, and purpose below is preserved exactly as originally defined.
