@@ -1,6 +1,8 @@
 # RiftStrike Mini
 # 2.5D Standalone Terminal Ballistics Simulator — Technical Overview
 
+> [!NOTE]  
+> This page serves as a high-level overview for the 2.5D standalone variant. It is written in deliberately neutral language to demonstrate design reasoning and independance compared to the game engine plugin versions of it.
 
 Following architectural refinement and refactoring, the RiftStrike Ballistic System includes a dedicated 2.5D standalone variant: a lightweight self-contained terminal ballistics simulator.
 
@@ -8,9 +10,12 @@ This variant focuses on numerical precision, rapid parameter exploration, and cl
 Real world accuracy is key and priority in its design and implementation.
 
 > [!NOTE]  
-> This page serves as a high-level overview for the 2.5D standalone variant. It is written in deliberately neutral language to demonstrate design reasoning and independance compared to the game engine plugin versions of it.
+> This project is still in development. Visuals and UI that you see in the images are not final. UI and visuals is not my strongest skill. I go by function over form.
 
- ![](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/tree/main/RiftstrikeImages/Riftstrike2d_1.png)
+
+<img width="640" height="320" alt="Dev_Image" src="https://github.com/user-attachments/assets/2e36b77d-963c-423e-b8d6-8ab80fb514a7" />
+
+
 
 ## Data Handling
 
@@ -46,5 +51,8 @@ It presents quantitative results. Penetration depth is calculated. Residual velo
 It includes export options. Results can be saved as CSV.
 
 It offers extensibility points. Future modelling, batch processing, and automation are anticipated.
+
+<img width="640" height="320" alt="Dev_Image2" src="https://github.com/user-attachments/assets/0d8ad44d-cb07-45af-8147-6cc01dbf5a80" />
+
 
 This 2.5D standalone simulator maintains the same physical accuracy and material reasoning as the main system. It is optimised for lightweight desktop execution and rapid iterative analysis.
