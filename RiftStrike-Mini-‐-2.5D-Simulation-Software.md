@@ -10,6 +10,8 @@ Real world accuracy is key and priority in its design and implementation.
 > [!NOTE]  
 > This page serves as a high-level overview for the 2.5D standalone variant. It is written in deliberately neutral language to demonstrate design reasoning and independance compared to the game engine plugin versions of it.
 
+ ![](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/tree/main/RiftstrikeImages/Riftstrike2d_1.png)
+
 ## Data Handling
 
 No projectiles or materials are embedded or hardcoded.
