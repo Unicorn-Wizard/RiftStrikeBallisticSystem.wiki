@@ -70,3 +70,6 @@ This capability is provided through an optional interface that any object can im
   - Full hit context data
 
 This pattern enables localized, damage-aware material behavior without requiring per-triangle or volumetric data in most practical cases.
+
+## Footer Disclaimer
+This page provides conceptual overviews only. See the [LICENSE](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/wiki/LICENSE) and home page disclaimer for usage restrictions.
