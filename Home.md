@@ -129,4 +129,4 @@ The same underlying ballistic and terminal-effects model has been implemented in
 This repository is a personal technical portfolio piece demonstrating my understanding of ballistic simulation systems. 
 The contents are provided for evaluation purposes only and are not licensed for redistribution, commercial use, or direct replication.
 See LICENSE file for details.  
-Copyright © [Shaun Brown] 2022–2026. All rights reserved.
+Copyright © Shaun Brown 2022–2026. All rights reserved.
