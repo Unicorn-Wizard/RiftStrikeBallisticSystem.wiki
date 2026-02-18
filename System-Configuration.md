@@ -144,3 +144,7 @@ These are typically provided as template entries in the engine's base configurat
 - Effect: Defines starting conditions for air density and drag calculations at world origin.
 
 > Material registry entries, fallback tags, and additional mapping sources are configured in a separate section (see [[Materials-Reference]]).
+
+
+## Footer Disclaimer
+This page provides conceptual overviews only. See the [LICENSE](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/wiki/LICENSE) and home page disclaimer for usage restrictions.
