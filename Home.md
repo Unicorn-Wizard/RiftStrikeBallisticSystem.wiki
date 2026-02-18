@@ -31,6 +31,8 @@ The system models two main categories of simulated objects:
   - Material interaction rules that influence deformation, breakup, and spalling generation  
   - Authored through reusable data containers
 
+**This system does not rely on objects, actors, or components for simulation.** Instead, it uses pure data assets combined with numerical integration to continuously determine position, predicted next position, velocity, and acceleration throughout the flight path.
+
 Both entity types are coordinated by a persistent, world-lifespan simulation authority that:
 
 - Assigns globally unique, persistent identifiers  
@@ -51,6 +53,8 @@ Object response is governed by an extended material dataset focused on failure m
 - Rate-dependent behavior modifier  
 - Ricochet probability surface (angle, randomness, material-specific)  
 - Phase / granularity flags (fluid, granular media, etc.)
+
+**Taking a material-science-first approach, the system draws on principles similar to finite element method (FEM) analysis to evaluate the properties and surfaces of both the projectile and the target.** This bidirectional consideration determines penetration likelihood, energy dissipation rate, surface fracture probability, and ricochet chance.
 
 Resolution order (highest to lowest priority):
 
