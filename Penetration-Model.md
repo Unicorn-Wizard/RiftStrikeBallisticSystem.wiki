@@ -50,3 +50,6 @@ Several elements are factored into the evaluation to capture real-world variabil
 This model demonstrates a balanced approach to computational efficiency and physical accuracy, prioritizing material science fundamentals in real-time contexts.
 
 > Related concepts → [[Materials-Reference]] (property sets), [[Underlying-Maths]]
+
+## Footer Disclaimer
+This page provides conceptual overviews only. See the [LICENSE](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/wiki/LICENSE) and home page disclaimer for usage restrictions.
