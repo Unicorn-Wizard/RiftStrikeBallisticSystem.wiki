@@ -85,3 +85,6 @@ $$
 $$
 
 The offset approach yields more consistent mean nearest-neighbor distances (≈3.13–3.35) across typical fragment counts compared to the standard lattice (≈3.09).
+
+## Footer Disclaimer
+This page provides conceptual overviews only. See the [LICENSE](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/wiki/LICENSE) and home page disclaimer for usage restrictions.
