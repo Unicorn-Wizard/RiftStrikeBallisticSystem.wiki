@@ -81,9 +81,9 @@ A singleton-style registry handles runtime resolution, caching, dynamic modifica
 - **Penetration & failure**  
   Combined energy depletion + fracture/yield threshold model  
   Bidirectional material coupling in detailed mode  
-  Cumulative thickness & remaining energy tracking
+  Cumulative thickness & remaining energy tracking  
 
-No raycasts, simplistic penetration cones, or cheap workarounds are used; the system relies on proper numerical integration and material-based failure criteria.
+  No raycasts, simplistic penetration cones, or cheap workarounds are used; the system relies on proper numerical integration and material-based failure criteria.
 
 - **Ricochet**  
   Probabilistic, angle-driven with material-tuned parameters
