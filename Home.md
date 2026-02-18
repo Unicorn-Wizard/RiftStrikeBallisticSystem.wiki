@@ -83,6 +83,8 @@ A singleton-style registry handles runtime resolution, caching, dynamic modifica
   Bidirectional material coupling in detailed mode  
   Cumulative thickness & remaining energy tracking
 
+No raycasts, simplistic penetration cones, or cheap workarounds are used; the system relies on proper numerical integration and material-based failure criteria.
+
 - **Ricochet**  
   Probabilistic, angle-driven with material-tuned parameters
 
