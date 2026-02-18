@@ -69,3 +69,6 @@ All read operations are safe for concurrent access and designed for low overhead
 
 > [!NOTE]  
 > Activation, removal, and registration methods are intentionally described at a high conceptual level in this reference to maintain abstraction and avoid exposing sensitive implementation patterns.
+
+## Footer Disclaimer
+This page provides conceptual overviews only. See the [LICENSE](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/wiki/LICENSE) and home page disclaimer for usage restrictions.
