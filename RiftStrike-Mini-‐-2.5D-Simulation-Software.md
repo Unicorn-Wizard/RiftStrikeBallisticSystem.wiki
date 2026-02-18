@@ -56,3 +56,6 @@ It offers extensibility points. Future modelling, batch processing, and automati
 
 
 This 2.5D standalone simulator maintains the same physical accuracy and material reasoning as the main system. It is optimised for lightweight desktop execution and rapid iterative analysis.
+
+## Footer Disclaimer
+This page provides conceptual overviews only. See the [LICENSE](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/wiki/LICENSE) and home page disclaimer for usage restrictions.
