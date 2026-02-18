@@ -6,9 +6,11 @@ After a complete architectural redesign and thorough refactoring, **RiftStrike B
 This wiki serves as a detailed, personal technical notebook. Its primary purposes are:
 
 - To document the system's internal design, physics rationale, numerical methods, and engineering decisions for my own long-term reference
-- To clearly demonstrate in-depth understanding of material science, high-velocity impact physics, real-time numerical integration, multithreaded simulation architecture, and cross-engine portability principles
+- To clearly demonstrate in-depth understanding of material science, high-velocity impact physics, real-time numerical integration, multithreaded simulation architecture, and cross-engine portability principles.
 
-The content is written in deliberately engine-agnostic language and structure. The original implementation targeted Unreal Engine, but the mathematics, data models, lookup strategies, failure criteria, and threading patterns are structured to be directly translatable to other modern engines (Unity, Lumberyard/CryEngine, custom engines) that offer line-trace/physics-query support and background task capabilities.
+
+The content is written in deliberately engine-agnostic language and structure. The original implementation was built for Unreal Engine. A Unity variant has been developed. A Lumberyard/CryEngine port is in progress. The mathematics, data models, lookup strategies, failure criteria, and threading patterns are designed to be directly translatable to other modern engines that offer line-trace/physics-query support and background task capabilities.
+
 
 > [!CAUTION]  
 > No complete implementation patterns, full source snippets, exact class hierarchies, or easily replicated logic blocks are provided.  
