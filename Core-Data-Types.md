@@ -258,3 +258,7 @@ Statistical spread pattern definition.
 *Defaults loosely match 12-gauge 00 buckshot at close range.*
 
 > Further types are detailed on pages where they are most relevant.
+
+
+## Footer Disclaimer
+This page provides conceptual overviews only. See the [LICENSE](https://github.com/Unicorn-Wizard/RiftStrikeBallisticSystem/wiki/LICENSE) and home page disclaimer for usage restrictions.
