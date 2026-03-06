@@ -1,7 +1,7 @@
 # RiftStrike Ballistic System - Technical Reference Overview
 
 > [!IMPORTANT]  
-> This wiki documents conceptual knowledge and high-level design decisions in terminal ballistics simulation. It is not a complete implementation guide and should not be used for direct replication or commercial cloning. All detailed implementation remains proprietary.
+> This wiki documents conceptual knowledge and high-level design decisions in terminal ballistics simulation. It is provided strictly for demonstration of expertise and evaluation purposes. It is not a complete implementation guide and should not be used for direct replication or commercial development. All detailed implementation remains proprietary.
 
 After a complete architectural redesign and thorough refactoring, **RiftStrike Ballistic System** (formerly Unicorn Ballistic System) implements physically motivated terminal ballistics simulation with emphasis on material failure, penetration mechanics, ricochet behavior, and spalling effects.
 
