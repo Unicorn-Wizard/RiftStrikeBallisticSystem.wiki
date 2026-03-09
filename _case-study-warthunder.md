@@ -1,10 +1,9 @@
-
 # Case Study: War Thunder – Ballistic and Penetration/Armor Systems
 
 **Game**       | War Thunder  
 **Developer**  | Gaijin Entertainment  
 **Release**    | 2013 / ongoing (major balance & penetration updates through 2026)  
-**Genre**      | Combined-arms MMO vehicle combat (ground/air realistic battles)  
+**Genre**      | Combined-arms multiplayer vehicle combat (ground/air realistic battles)  
 **Case Studied State** | As of latest patches (2026) – formula-based penetration with volumetric armor, normalization, and community-reported drag/gravity behaviour
 
 ## Overview
@@ -32,7 +31,7 @@ Armor degradation is limited; repeated hits on the exact same spot do not progre
 ### 1.3 Strengths, Weaknesses & Trade-offs
 The formula-based approach delivers high transparency and historical accuracy for thousands of vehicles without manual per-shell tuning, supporting the game’s enormous content scope. Volumetric armor and normalization create satisfying “skill shots” against angled or composite targets.  
 
-However, the lack of advanced environmental drag, material fatigue, or true path deviation on edge strikes can feel arcade-like at extreme ranges or unusual geometries. Player feedback often highlights frustration with non-degrading armor and occasional “magic” penetrations through corners as Common feedback notes frustrations like inconsistent non-penetration at plate joints, turret rings, edges, or shells "swallowed" by volumetrics without effect. The balance prioritises accessible, fast-paced combined-arms gameplay over ultra-realistic terminal ballistics, resulting in a meta where ammunition selection and angling remain critical yet forgiving enough for broad appeal.
+However, the lack of advanced environmental drag, material fatigue, or true path deviation on edge strikes can feel arcade-like at extreme ranges or unusual geometries. Player feedback often highlights frustration with non-degrading armor and occasional “magic” penetrations through corners. Common feedback notes frustrations like inconsistent non-penetration at plate joints, turret rings, edges, or shells “swallowed” by volumetrics without effect. The balance prioritises accessible, fast-paced combined-arms gameplay over ultra-realistic terminal ballistics, resulting in a meta where ammunition selection and angling remain critical yet forgiving enough for broad appeal.
 
 ## Part 2 – Comparison to Riftstrike
 
@@ -42,42 +41,38 @@ Riftstrike employs deterministic physics-based simulation (layered materials, en
 
 | Mechanic                  | War Thunder Approach                                      | Riftstrike Approach                                              | Comparison & Trade-offs                     |
 |---------------------------|-----------------------------------------------------------|------------------------------------------------------------------|---------------------------------------------|
-| Trajectory Simulation     | Gravity + basic drag; continuous arc calculation          | Velocity-Verlet integration with quadratic drag (G1/G7), altitude/temperature/humidity-adjusted density, optional 3D wind | War Thunder's accessible fun and massive vehicle roster; Riftstrike trade-off of higher development effort and balancing challenges |
-| Penetration Logic         | Formula-based (DeMarre/Lanz-Odermatt) with normalization  | Bidirectional material coupling (density, strengths, fracture toughness, strain-rate factor) in Detailed mode | War Thunder prioritises fast historical accuracy and immediate fun; Riftstrike trade-off of increased complexity |
-| Armor Interaction         | Volumetric + line-of-sight thickness; limited degradation | Layered PhysMatProperties with cumulative energy dissipation, fatigue, spall and heat effects | War Thunder's volumetric model supports thousands of vehicles with broad appeal; Riftstrike trade-off of higher development effort, though layered evaluation avoids volumetric edge/joint inconsistencies |
-| Ricochet & Angle Handling | Angle-driven probability + normalization modifier         | Custom ricochet curves per material, angle + velocity + residual energy | War Thunder uses normalization for satisfying skill shots; Riftstrike trade-off of greater expertise needed and balancing challenges |
-| Environmental Influence   | None (pure ballistics)                                    | ReferenceEnvironment struct drives density; DragFidelity levels up to Advanced | War Thunder maintains responsive combined-arms gameplay; Riftstrike trade-off of less immediate fun for casual players |
-| Randomness & Predictability | Minimal RNG; mostly deterministic                        | Explicitly minimised RNG; fully deterministic when parameters known | War Thunder tunes outcomes for fair large-scale battles; Riftstrike trade-off of increased expertise needed |
-| Armor Degradation         | No progressive weakening from repeated hits               | Modular fatigue, spall and heat accumulation across layers       | War Thunder keeps armor consistent for quick matches; Riftstrike trade-off of added complexity and balancing challenges |
+| Trajectory Simulation     | Gravity + basic drag; continuous arc calculation          | Velocity-Verlet integration with quadratic drag (G1/G7), altitude/temperature/humidity-adjusted density, optional 3D wind | War Thunder's responsive scale across thousands of vehicles; Riftstrike trade-off of steeper mastery curve for new players |
+| Penetration Logic         | Formula-based (DeMarre/Lanz-Odermatt) with normalization  | Bidirectional material coupling (density, strengths, fracture toughness, strain-rate factor) in Detailed mode | War Thunder prioritises fast historical accuracy; Riftstrike trade-off of less "one-formula-fits-all" simplicity |
+| Armor Interaction         | Volumetric + line-of-sight thickness; limited degradation | Layered PhysMatProperties with cumulative energy dissipation, fatigue, spall and heat effects | War Thunder's volumetric model supports huge content volume; Riftstrike trade-off of shifting focus from quick angling to material knowledge |
+| Ricochet & Angle Handling | Angle-driven probability + normalization modifier         | Custom ricochet curves per material, angle + velocity + residual energy | War Thunder uses normalization for satisfying skill shots; Riftstrike trade-off of requiring deeper angle/velocity understanding |
+| Environmental Influence   | None (pure ballistics)                                    | ReferenceEnvironment struct drives density; DragFidelity levels up to Advanced | War Thunder keeps battles responsive; Riftstrike trade-off of added simulation overhead in large matches |
+| Randomness & Predictability | Minimal RNG; mostly deterministic                        | Explicitly minimised RNG; fully deterministic when parameters known | War Thunder tunes for fair large-scale battles; Riftstrike trade-off of reduced "lucky bounce" moments |
+| Armor Degradation         | No progressive weakening from repeated hits               | Modular fatigue, spall and heat accumulation across layers       | War Thunder keeps armor consistent for quick matches; Riftstrike trade-off of turning battles into sustained attrition |
 
 ### 2.2 Design Insights & Trade-offs
-- War Thunder’s formula-based penetration and volumetric armor enable historical accuracy across thousands of vehicles with broad appeal; Riftstrike alternative of full material simulation increases development effort and balancing challenges.
-- War Thunder favours immediate fun through normalization and transparent formulas; Riftstrike trade-off of layered evaluation adds complexity and reduces casual accessibility.
-- War Thunder’s limited armor degradation supports fast-paced battles; Riftstrike alternative of modular fatigue increases development effort.
-- War Thunder’s volumetric supports quick content iteration across vehicles; Riftstrike layered PhysMat avoids joint/edge "swallow" issues but increases development effort.
-- War Thunder uses normalization for satisfying angled skill shots; Riftstrike trade-off of custom curves requires greater expertise and balancing challenges.
-- War Thunder omits advanced environmental drag to keep gameplay responsive; Riftstrike alternative of DragFidelity levels increases development effort and less immediate fun for casual players.
+- War Thunder’s formula-based penetration and volumetric armor enable historical accuracy across thousands of vehicles; Riftstrike alternative of full material simulation creates a steeper mastery curve for new players.
+- War Thunder favours immediate fun through normalization and transparent formulas; Riftstrike trade-off of layered evaluation can reduce the "one-formula-fits-all" simplicity.
+- War Thunder’s limited armor degradation supports fast-paced battles; Riftstrike layered degradation shifts focus from quick angling to material knowledge.
+- War Thunder uses normalization for satisfying angled skill shots; Riftstrike custom curves trade some simplicity for deeper predictability.
+- War Thunder omits advanced environmental drag to keep gameplay responsive; Riftstrike full DragFidelity adds realism but increases simulation overhead.
 
 **Scenario example – medium range, 60° angled RHA plate:**  
-War Thunder: applies normalization and line-of-sight thickness for clear skill-shot penetration — accessible fun for all players. Riftstrike: evaluates preserved velocity, angle and material traits for partial penetration with spall — trade-off of higher development effort and balancing challenges.
+War Thunder: applies normalization and line-of-sight thickness for clear skill-shot penetration — accessible fun for all players. Riftstrike: evaluates preserved velocity, angle and material traits for partial penetration with spall — trade-off of steeper mastery curve for new players.
 
 **Scenario example – repeated hits on composite armor:**  
-War Thunder: leaves the plate unchanged after each non-penetrating strike for consistent matches. Riftstrike: accumulates fatigue and heat, eventually lowering resistance — trade-off of added complexity and less immediate fun for casual players.
+War Thunder: leaves the plate unchanged after each non-penetrating strike for consistent matches. Riftstrike: accumulates fatigue and heat — trade-off of turning battles into sustained attrition.
 
 **Scenario example – shot at turret ring joint:**  
-War Thunder: volumetric risks inconsistent non-pen or swallow — scale trade-off. Riftstrike: layered evaluation ensures consistent resolution — trade-off of balancing challenges.
-
-**Scenario example – high-altitude engagement:**  
-War Thunder: drag remains constant for responsive gameplay. Riftstrike: Advanced DragFidelity reduces air density at altitude — trade-off of higher development effort.
+War Thunder: volumetric risks inconsistent non-pen or swallow — scale trade-off. Riftstrike: layered evaluation ensures consistent resolution — trade-off of requiring deeper angle/velocity understanding.
 
 **Scenario example – multiplayer realistic battle with mixed vehicle tiers:**  
-War Thunder: formula-based penetration and normalization create fair, satisfying outcomes across thousands of vehicles and skill levels; strong multiplayer balance through accessibility. Riftstrike: full layered simulation would require extensive balancing effort to avoid frustrating newer players.
+War Thunder: formula-based penetration and normalization create fair, satisfying outcomes across thousands of vehicles and skill levels — strong multiplayer balance through accessibility. Riftstrike: full layered simulation creates a steeper mastery curve for newer players.
 
 ## Conclusion
 
 War Thunder stands out by delivering transparent, historically grounded vehicle combat that perfectly supports its core experience of massive combined-arms battles and satisfying skill shots across one of the largest vehicle rosters in gaming. The developers made pragmatic choices by using formula-based penetration, volumetric armour, and normalisation. These decisions allow the game to scale to thousands of vehicles while keeping gameplay responsive and accessible, prioritising broad appeal and fast-paced tactical depth over deeper material simulation.
 
-Riftstrike takes a different path with its layered material evaluation, full atmospheric modifiers, modular degradation, and deterministic physics. This approach is optimised for both real-world accuracy and tactical predictability, offering greater granularity, progressive damage, and component-specific realism — including richer spall and wear mechanics that could align well with War Thunder’s long-term goals of more physicalised systems. Riftstrike’s layered material properties also provide more granular tuning parameters (density, fracture toughness, strain-rate factors, etc.), which could offer greater balancing flexibility when designing fictional armours or exotic composites, though this comes at the cost of higher development effort and balancing complexity.
+Riftstrike takes a different path with its layered material evaluation, full atmospheric modifiers, modular degradation, and deterministic physics. This approach is optimised for both real-world accuracy and tactical predictability, offering greater granularity, progressive damage, and component-specific realism — including richer spall and wear mechanics that could align well with War Thunder’s long-term goals of more physicalised systems. Riftstrike’s layered material properties also provide more granular tuning parameters (density, fracture toughness, strain-rate factors, etc.), which could offer greater balancing flexibility when designing fictional armours or exotic composites, though this comes at the cost of increased development and testing overhead.
 
 In the end, ballistic and penetration systems are contextual design choices rather than universal hierarchies. War Thunder demonstrates how a formula-driven, volumetric model can successfully power an enormous historical sandbox with wide player appeal, while Riftstrike is optimised for projects that prioritise real-world accuracy, simulation depth, environmental nuance, and progressive material behaviour. The best approach always depends on the project’s scope, performance targets, content scale, and intended player experience.
 
