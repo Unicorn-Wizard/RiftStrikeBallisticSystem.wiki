@@ -6,7 +6,7 @@ All case studies are written in a neutral, analytical style and focus on design 
 
 ### Published Case Studies
 
-- **[War Thunder](./case-study-warthunder)** — Large scale historical vehicle combat
+- **[War Thunder](_case-study-warthunder)** — Large scale historical vehicle combat
 - **[Sniper Elite](./case-study-sniper-elite)** — Cinematic arcade sniping. 
 - **[Escape from Tarkov](./case-study-escape-from-tarkov)** — Realistic extraction shooter.
 - **[Sniper Ghost Warrior Contracts 2](./case-study-sniper-ghost-warrior-contracts-2)** — Realistic long-range tactical sniping  
