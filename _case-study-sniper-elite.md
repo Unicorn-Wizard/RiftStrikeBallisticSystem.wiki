@@ -80,8 +80,8 @@ No single ballistic model fits every project. The best choice ultimately depends
 - Fan spreadsheets and in-game testing documenting simplified penetration thresholds and wind compensation
 
 ## See Also
-- RiftStrike Ballistic System – Technical Reference Overview
-- Materials & Physical Properties
-- Penetration Model Reference
-- Underlying Mathematics
-- Core Data Types
+- RiftStrike Technical Overview - [[Home]]
+- [[Materials Reference]]
+- [[Penetration Model]]
+- [[Underlying Maths]]
+- [[Core Data Types]]
