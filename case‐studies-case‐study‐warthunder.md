@@ -1,1 +1,0 @@
-<!-- This page is inside the case-studies folder -->
