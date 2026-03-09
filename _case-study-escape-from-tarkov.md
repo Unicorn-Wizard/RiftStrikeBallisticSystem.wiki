@@ -86,8 +86,8 @@ No single ballistic model fits every project. The best choice ultimately depends
 - NoFlinch and other community testing videos documenting penetration mechanics
 
 ## See Also
-- RiftStrike Ballistic System – Technical Reference Overview
-- Materials & Physical Properties
-- Penetration Model Reference
-- Underlying Mathematics
-- Core Data Types
+- RiftStrike Technical Overview - [[Home]]
+- [[Materials Reference]]
+- [[Penetration Model]]
+- [[Underlying Maths]]
+- [[Core Data Types]]
