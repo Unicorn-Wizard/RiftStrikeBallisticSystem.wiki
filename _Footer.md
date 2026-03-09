@@ -1,2 +1,2 @@
 **Human-Authored Content Disclaimer**  
-This project and wiki was created entirely by me. Without any use of generative AI. I strongly dislike generative AI and avoid it in my work. The only AI tools involved were basic spelling and grammar checkers/correctors.
+This project and wiki was created 100% by me, with no involvement from generative AI. I strongly dislike generative AI and avoid it in my work. the only AI tools used were spelling and grammar checkers/correctors, as a brain injury affects my writing precision— this is an accessibility aid, not a shortcut for anything else.
