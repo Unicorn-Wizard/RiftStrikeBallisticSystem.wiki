@@ -83,8 +83,8 @@ In the end, ballistic and penetration systems are contextual design choices rath
 - Reddit r/Warthunder technical threads on ballistic behaviour and armor deformation requests
 
 ## See Also
-- RiftStrike Ballistic System – Technical Reference Overview
-- Materials & Physical Properties
-- Penetration Model Reference
-- Underlying Mathematics
-- Core Data Types
+- [[RiftStrike Ballistic System – Technical Reference Overview]]
+- [[Materials & Physical Properties]]
+- [[Penetration Model Reference]]
+- [[Underlying Mathematics]]
+- [[Core Data Types]]
