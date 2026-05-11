@@ -11,10 +11,10 @@ This wiki serves as a detailed, personal technical notebook. Its primary purpose
 - To clearly demonstrate in-depth understanding of material science, high-velocity impact physics, real-time numerical integration, multithreaded simulation architecture, and cross-engine portability principles.
 
 
-The content is written in deliberately engine-agnostic language and structure. The original implementation was built for Unreal Engine. A Unity variant has been developed. A Lumberyard/CryEngine port is in progress. The mathematics, data models, lookup strategies, failure criteria, and threading patterns are designed to be directly translatable to other modern engines that offer line-trace/physics-query support and background task capabilities.
+The content is written in deliberately engine-agnostic language and structure. The original implementation (Unicorn  Balistics System) was built for Unreal Engine. A Unity variant has been developed. A OD3E port has recently been completed. The mathematics, data models, lookup strategies, failure criteria, and threading patterns are designed to be directly translatable to other modern engines that offer physics query support and background task capabilities, which is most modern engines.
 
 
-> [!CAUTION]  
+> [!IMPORTANT]  
 > No complete implementation patterns, full source snippets, exact class hierarchies, or easily replicated logic blocks are provided.  
 > Descriptions emphasize concepts, equations, data structures, and reasoned trade-offs are sufficient to convey technical depth without exposing easily clonable production details.
 
@@ -114,7 +114,7 @@ This reference intentionally abstracts implementation-sensitive details while cl
 
 ## Broader Context & Related Work
 
-The same underlying ballistic and terminal-effects model has been implemented in Unity (complete), Unreal Engine 5 (complete), is being adapted for Lumberyard/CryEngine, and powers an in-progress standalone 2.5D penetration simulator for fast, accurate real-world validation.
+The same underlying ballistic and terminal-effects model has been implemented in Unity (complete), Unreal Engine 5 (complete), OD3E (Complete), and powers an in-progress standalone 2.5D penetration/material simulator for fast, accurate real-world validation.
 
 
 
@@ -126,7 +126,7 @@ The same underlying ballistic and terminal-effects model has been implemented in
 
 
 ## Important Note
-This repository is a personal technical portfolio piece demonstrating my understanding of ballistic simulation systems. 
+This repository is a personal technical portfolio piece demonstrating my understanding of ballistic simulation and material science systems. 
 The contents are provided for evaluation purposes only and are not licensed for redistribution, commercial use, or direct replication.
 
 If you are interested in something like this for your games/projects. I am open to freelance/contract and even fulltime work.
